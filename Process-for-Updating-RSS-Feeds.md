@@ -1,6 +1,10 @@
 ## Import an Existing Show Into Transistor
 
-1) Use the current Goodstuff RSS feed, i.e. `https://goodstuff.network/morningshow/feed.xml`, and add a new show to Transistor making sure to **import an existing podcast** and **entering your RSS feed manually**.
+1) Use the current Goodstuff RSS feed, i.e. `https://goodstuff.network/morningshow/feed.xml`, and add a new show to Transistor.
+
+Make sure to **import an existing podcast** and **entering your RSS feed manually**. **Don't** search for your show in Apple Podcasts.
+
+When you import, it will take a few minutes (or an hour) depending on how many episodes you have.
 
 2) Check the new show in Transistor and make sure the show's settings transferred. i.e. `https://dashboard.transistor.fm/shows/25-a-video-game-review-podcast/edit`
 
