@@ -18,6 +18,10 @@ When you import, it will take a few minutes (or an hour) depending on how many e
 
 i.e. `rss: https://goodstuff.network/25c/feed.xml` becomes `rss: https://feeds.transistor.fm/25-a-video-game-review-podcast`
 
-5) Optional for now but eventually we'll have to replace each episodes MP3 url in the episode page's HTML metadata. 
+5) Update [_redirects](https://github.com/GoodStuff-Fm/goodstuff/blob/master/_redirects) to point to new RSS feed URL.
+
+i.e. on a new line put `/25c/feed.xml https://feeds.transistor.fm/25-a-video-game-review-podcast` with your correct info.
+
+6) Optional for now but eventually we'll have to replace each episodes MP3 url in the episode page's HTML metadata. 
 
 We don't have to delete the old "show" in Transistor but eventually it'd be good to have consistency for tracking download numbers.
