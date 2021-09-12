@@ -1,4 +1,4 @@
-## Import Existing Show Into Transistor
+## Import an Existing Show Into Transistor
 
 1) Use the current Goodstuff RSS feed, i.e. `https://goodstuff.network/morningshow/feed.xml`, and add a new show to Transistor making sure to **import an existing podcast** and **entering your RSS feed manually**.
 
